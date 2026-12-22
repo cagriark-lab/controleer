@@ -1,41 +1,45 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Controleer – Mac uygulaması</title>
-<meta name="description" content="Mac'ini iPhone'undan kontrol et: touchpad, klavye ve kumanda. Ücretsiz Mac uygulamasını indir.">
+<title>Controleer – Mac app</title>
+<meta name="description" content="Control your Mac from your iPhone: touchpad, keyboard and remote. Download the free Mac app.">
 <link rel="icon" href="ikon.png"><link rel="stylesheet" href="stil.css">
+<script>
+  // Türkçe tarayıcılar Türkçe sayfaya (?lang=en ile İngilizce kalır)
+  if (!/[?&]lang=en/.test(location.search) && (navigator.languages || [navigator.language]).some(function (l) { return /^tr/i.test(l); })) location.replace('tr.html');
+</script>
 </head>
 <body><main>
 <div class="ust">
-  <img src="ikon.png" alt="Controleer simgesi">
+  <img src="ikon.png" alt="Controleer icon">
   <h1>Controleer</h1>
-  <p class="alt">Mac'ini iPhone'undan kontrol et: touchpad, klavye, kısayol çarkı ve kumanda.</p>
+  <p class="alt">Control your Mac from your iPhone: touchpad, keyboard, shortcut wheel and remote.</p>
   <a class="dugme" href="https://github.com/cagriark-lab/controleer/releases/latest/download/Controleer.dmg">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>
-    Mac için indir
+    Download for Mac
   </a>
-  <p class="not">Ücretsiz · macOS 13 veya üstü · Apple tarafından onaylandı (notarize)</p>
+  <p class="not">Free · macOS 13 or later · Notarized by Apple</p>
 </div>
 
-<h2>Kurulum</h2>
+<h2>Setup</h2>
 <div class="kart"><ol>
-  <li><b>Controleer.dmg</b> dosyasını aç ve Controleer'ı <b>Uygulamalar</b> klasörüne sürükle.</li>
-  <li>Uygulamalar'dan Controleer'ı aç. Menü çubuğunda iPhone simgesi belirir.</li>
-  <li>Mac sorduğunda <b>Erişilebilirlik</b> iznini ver: Sistem Ayarları › Gizlilik ve Güvenlik › Erişilebilirlik › Controleer'ı aç. Bu izin fare ve klavyeyi kontrol etmek için gerekli.</li>
-  <li>iPhone'da Controleer'ı aç, listeden Mac'ini seç ve Mac ekranında çıkan 6 haneli kodu gir.</li>
+  <li>Open <b>Controleer.dmg</b> and drag Controleer into your <b>Applications</b> folder.</li>
+  <li>Open Controleer from Applications. An iPhone icon appears in the menu bar.</li>
+  <li>When asked, grant <b>Accessibility</b> permission: System Settings › Privacy &amp; Security › Accessibility › turn on Controleer. This is required to control the mouse and keyboard.</li>
+  <li>Open Controleer on your iPhone, choose your Mac and enter the 6-digit code shown on your Mac.</li>
 </ol></div>
 
-<h2>Güvenlik</h2>
+<h2>Security</h2>
 <div class="kart">
-  <p style="margin:0">iPhone ile Mac yalnızca aynı Wi‑Fi ağında, doğrudan birbirleriyle konuşur; hiçbir sunucuya veri gitmez. Eşleştirme kodu ağa hiç gönderilmez, bütün bağlantı uçtan uca şifrelenir. Eşleşmiş cihazları menü çubuğundaki <i>Eşleşmiş cihazlar</i> bölümünden tek tek kaldırabilirsin.</p>
+  <p style="margin:0">Your iPhone and Mac talk directly to each other over your Wi‑Fi network; no data goes to any server. The pairing code is never sent over the network, and the whole connection is end-to-end encrypted. You can remove paired devices one by one from <i>Paired devices</i> in the menu bar.</p>
 </div>
 
-<h2>Destek</h2>
+<h2>Support</h2>
 <div class="kart">
-  <p style="margin:0"><b>Mac listede çıkmıyor mu?</b> iPhone ile Mac'in aynı Wi‑Fi ağında olduğundan, Mac'te Controleer'ın açık olduğundan ve iPhone'da Ayarlar › Controleer › <i>Yerel Ağ</i> izninin açık olduğundan emin ol. Mac'te güvenlik duvarı açıksa Controleer'a gelen bağlantılara izin ver.</p>
-  <p style="margin:16px 0 0">Başka bir sorun ya da öneri için: <a href="https://github.com/cagriark-lab/controleer/issues">bize yaz</a>.</p>
+  <p style="margin:0"><b>Your Mac doesn't show up?</b> Make sure your iPhone and Mac are on the same Wi‑Fi network, Controleer is open on your Mac, and <i>Local Network</i> is turned on in iPhone Settings › Controleer. If your Mac's firewall is on, allow incoming connections for Controleer.</p>
+  <p style="margin:16px 0 0">For other questions or suggestions: <a href="https://github.com/cagriark-lab/controleer/issues">contact us</a>.</p>
 </div>
 
-<footer><a href="gizlilik.html">Gizlilik Politikası</a> · © 2026 Cagri Akin Ark</footer>
+<footer><a href="tr.html">Türkçe</a> · <a href="privacy.html">Privacy Policy</a> · © 2026 Cagri Akin Ark</footer>
 </main></body></html>
